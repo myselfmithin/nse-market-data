@@ -754,5 +754,19 @@
     "option": "CE",
     "expiry": "29-Dec-2026",
     "strike": 1350.0
+  },
+  "2026-12-01_RELIANCE_29-Dec-2026_1340.0_CE": {
+    "date": "2026-12-01",
+    "symbol": "RELIANCE",
+    "option": "CE",
+    "expiry": "29-Dec-2026",
+    "strike": 1340.0
+  },
+  "2026-12-01_RELIANCE_29-Dec-2026_1350.0_CE": {
+    "date": "2026-12-01",
+    "symbol": "RELIANCE",
+    "option": "CE",
+    "expiry": "29-Dec-2026",
+    "strike": 1350.0
   }
 }
