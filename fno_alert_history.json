@@ -768,5 +768,19 @@
     "option": "CE",
     "expiry": "29-Dec-2026",
     "strike": 1350.0
+  },
+  "2026-12-03_INFY_29-Dec-2026_1240.0_CE": {
+    "date": "2026-12-03",
+    "symbol": "INFY",
+    "option": "CE",
+    "expiry": "29-Dec-2026",
+    "strike": 1240.0
+  },
+  "2026-12-03_RELIANCE_29-Dec-2026_1400.0_PE": {
+    "date": "2026-12-03",
+    "symbol": "RELIANCE",
+    "option": "PE",
+    "expiry": "29-Dec-2026",
+    "strike": 1400.0
   }
 }
