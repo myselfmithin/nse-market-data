@@ -796,5 +796,26 @@
     "option": "PE",
     "expiry": "29-Dec-2026",
     "strike": 1380.0
+  },
+  "2026-12-10_TATASTEEL_29-Dec-2026_190.0_CE": {
+    "date": "2026-12-10",
+    "symbol": "TATASTEEL",
+    "option": "CE",
+    "expiry": "29-Dec-2026",
+    "strike": 190.0
+  },
+  "2026-12-10_HDFCBANK_29-Dec-2026_800.0_PE": {
+    "date": "2026-12-10",
+    "symbol": "HDFCBANK",
+    "option": "PE",
+    "expiry": "29-Dec-2026",
+    "strike": 800.0
+  },
+  "2026-12-10_HDFCBANK_29-Dec-2026_840.0_CE": {
+    "date": "2026-12-10",
+    "symbol": "HDFCBANK",
+    "option": "CE",
+    "expiry": "29-Dec-2026",
+    "strike": 840.0
   }
 }
