@@ -845,5 +845,19 @@
     "option": "PE",
     "expiry": "29-Dec-2026",
     "strike": 810.0
+  },
+  "2026-12-16_HDFCBANK_29-Dec-2026_840.0_CE": {
+    "date": "2026-12-16",
+    "symbol": "HDFCBANK",
+    "option": "CE",
+    "expiry": "29-Dec-2026",
+    "strike": 840.0
+  },
+  "2026-12-16_ADANIPOWER_29-Dec-2026_195.0_CE": {
+    "date": "2026-12-16",
+    "symbol": "ADANIPOWER",
+    "option": "CE",
+    "expiry": "29-Dec-2026",
+    "strike": 195.0
   }
 }
