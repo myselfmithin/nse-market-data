@@ -859,5 +859,12 @@
     "option": "CE",
     "expiry": "29-Dec-2026",
     "strike": 195.0
+  },
+  "2026-12-18_TATASTEEL_29-Dec-2026_180.0_CE": {
+    "date": "2026-12-18",
+    "symbol": "TATASTEEL",
+    "option": "CE",
+    "expiry": "29-Dec-2026",
+    "strike": 180.0
   }
 }
