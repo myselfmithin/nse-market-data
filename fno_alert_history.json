@@ -866,5 +866,12 @@
     "option": "CE",
     "expiry": "29-Dec-2026",
     "strike": 180.0
+  },
+  "2026-12-22_NTPC_29-Dec-2026_330.0_CE": {
+    "date": "2026-12-22",
+    "symbol": "NTPC",
+    "option": "CE",
+    "expiry": "29-Dec-2026",
+    "strike": 330.0
   }
 }
