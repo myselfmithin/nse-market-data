@@ -873,5 +873,12 @@
     "option": "CE",
     "expiry": "29-Dec-2026",
     "strike": 330.0
+  },
+  "2026-12-23_ONGC_29-Dec-2026_225.0_CE": {
+    "date": "2026-12-23",
+    "symbol": "ONGC",
+    "option": "CE",
+    "expiry": "29-Dec-2026",
+    "strike": 225.0
   }
 }
